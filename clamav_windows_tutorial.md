@@ -67,8 +67,8 @@ C:\Program Files\ClamAV\
 ├── clamd.conf
 └── freshclam.conf
 
-F:\Backup\
-D:\Taufik (IT Support)\Software\Anti Virus\Karantina\
+F:\dokumen\penting\
+D:\Karantina\
 ```
 
 ---
