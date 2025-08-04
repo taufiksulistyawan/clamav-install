@@ -37,7 +37,7 @@ freshclam.exe
 4. Jalankan scan (ganti sesuai folder milikmu):
 
 ```cmd
-clamscan.exe -r "F:\Backup\Backup Rudi PJOK" --move="D:\Taufik (IT Support)\Software\Anti Virus\Karantina" --infected --log="scanlog.txt"
+clamscan.exe -r "F:\dokumen\penting" --move="D:\Karantina" --infected --log="scanlog.txt"
 ```
 
 - `-r` = rekursif
