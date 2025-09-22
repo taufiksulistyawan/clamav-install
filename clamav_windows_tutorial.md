@@ -77,3 +77,36 @@ D:\Karantina\
 
 - [Dokumentasi ClamAV](https://docs.clamav.net/)
 - [ClamAV Test File (EICAR)](https://www.eicar.org/download-anti-malware-testfile/)
+
+
+Kalau file hilang karena virus, ada beberapa kemungkinan:
+
+1. **File hanya disembunyikan (hidden)**
+
+   * Banyak virus tidak menghapus file, tapi hanya menyembunyikannya.
+   * Coba tampilkan hidden file:
+
+     * **Windows** → buka File Explorer → klik **View > Options > Change folder and search options** → tab **View** → centang **Show hidden files, folders, and drives**, lalu hilangkan centang **Hide protected operating system files**.
+     * **Command Prompt** (buka CMD):
+
+       ```bat
+       attrib -s -h -r /s /d X:\*.*
+       ```
+
+       Ganti `X:` dengan drive tempat file hilang.
+       Ini akan menghapus atribut *system, hidden, read-only* yang biasanya dipasang virus.
+
+2. **File dipindahkan ke folder lain oleh virus**
+
+   * Cari pakai fitur **Search** di File Explorer atau pakai `dir /s filename.ext` di CMD untuk memastikan file tidak terselip di folder lain.
+
+3. **File terhapus permanen**
+
+   * Coba cek **Recycle Bin**, kalau tidak ada bisa pakai **software recovery**:
+
+     * Recuva
+     * PhotoRec/TestDisk
+     * EaseUS Data Recovery
+     * Disk Drill
+
+   Tips: jangan install software recovery di drive yang sama dengan file yang hilang, karena bisa menimpa data lama.
