@@ -37,7 +37,7 @@ freshclam.exe
 4. Jalankan scan (ganti sesuai folder milikmu):
 
 ```cmd
-clamscan.exe -r "F:\dokumen\penting" --move="D:\Karantina" --infected --log="scanlog.txt"
+clamscan.exe -r "F:\dokumen\penting" --move="D:\ClamAV\karantina" --infected --log="scanlog.txt"
 ```
 
 - `-r` = rekursif
